@@ -1,0 +1,7 @@
+# Reflection
+
+I created scaffolding for multiple data cleaning tasks for this project using GitHub Copilot. Copilot generated helpful initial code structures for tasks like loading data, cleaning column names, and handling missing values by adding descriptive comments before each function.
+
+I changed these recommendations to better fit the requirements of the assignment. For instance, I modified the logic to remove rows with missing prices or quantities because Copilot's original suggestion to fill in missing numeric values with zero would distort actual sales totals. Additionally, I improved column standardization to eliminate spaces and hyphens and included explicit error handling. By making these changes, the code was guaranteed to be correct, readable, and compliant with best practices.
+
+I learned how to strike a balance between human judgment and AI generated code thanks to this project. Copilot is useful for producing boilerplate code fast, but it is unable to comprehend the particular context of decisions about data quality. The quality of Copilot's recommendations was consistently enhanced by writing concise comments prior to activating it. All things considered, I developed expertise in workflow organization, data cleaning, and the ethical application of AI tools in software development.
